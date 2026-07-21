@@ -1,0 +1,93 @@
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Krona+One&family=Montserrat:wght@100..900&family=Petit+Formal+Script&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+  font-family:'Times New Roman', Times, serif
+}
+
+body{
+    background:#78D6C6;
+  color: white;
+  text-align: center;
+  background-image: url(fundoologin.png); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    min-height: 100vh; 
+    font-family: 'Times New Roman', Times, serif;
+    color: black; 
+}
+
+header {
+  background:none;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #1C4D8D;
+}
+
+nav a {
+  color: black;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #12486B;
+}
+
+a {
+  color: inherit;      
+  text-decoration: none;
+}
+    a:hover {
+  color: rgb(80, 108, 236);
+}
+
+.Conteudo_login_titulo{
+    font-family: #176B87 Ops One, sans-serif;
+    color: #001F3F;
+    font-size: 70px;
+    
+}
+
+.Conteudo_login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  gap: 15px;             
+  max-width: 320px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.Conteudo_login input[type="email"],
+.Conteudo_login input[type="password"] {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box; 
+}
+
+.Conteudo_login_botao {
+    width: 50%;       
+    padding: 12px;     
+    font-size: 16px;   
+    background-color: #6A9AB0; 
+    border: none;      
+    cursor: pointer;   
+    color: #021A54;   
+    border-radius: 4px; 
+}
+
+  .home {
+    color: #021A54;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+  }
